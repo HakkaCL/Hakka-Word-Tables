@@ -1,6 +1,6 @@
 # 欄位與記音規則
 
-本庫收錄客家方言的詞形與整詞讀音，每張表對應一個方言點，**統一採用繁體中文**（不收簡繁重複行）。記音符號、調類編號與 IPA 換算完全沿用姊妹庫 [`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)（九點字音表），以便字表與詞表直接串接與反查。
+本庫收錄客家方言的詞形與整詞讀音，每張表對應一個方言點，**統一採用繁體中文**（不收簡繁重複行）。記音符號、調類編號與 IPA 換算完全沿用姊妹庫 [`Hakka-Char-Tables`](https://github.com/HakkaCL/Hakka-Char-Tables)（十點字音表），以便字表與詞表直接串接與反查。
 
 ## 欄位
 

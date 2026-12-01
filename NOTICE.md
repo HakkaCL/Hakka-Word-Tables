@@ -23,7 +23,7 @@
 
 ## 其他
 
-詞表校勘與簡繁消歧期間，參照姊妹庫 `Hakka-Char-Tables`（九點字音表）與 OpenCC `s2t` 詞典作內部核對。
+詞表校勘與簡繁消歧期間，參照姊妹庫 `Hakka-Char-Tables`（十點字音表）與 OpenCC `s2t` 詞典作內部核對。
 
 ## 授權
 
