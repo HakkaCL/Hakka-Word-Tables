@@ -42,7 +42,7 @@
 
 ## 引用
 
-本庫：HakkaCL contributors（2027）《客家話詞音表》（Hakka Word Tables），v1.0.0。引用時請標示本庫名稱、版本與授權（CC BY 4.0）。
+本庫：HakkaCL contributors（2027）《客家話詞音表》（Hakka Word Tables），v1.0.1。引用時請標示本庫名稱、版本與授權（CC BY 4.0）。
 
 - 深圳寶安：《客家話大辭典》（寶安腔）網絡版，hakkadictionary.com。
 - 香港新界：香港本土語言保育協會客家話詞表，github.com/hkilang/TTS（MIT）。
